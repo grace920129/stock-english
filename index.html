@@ -395,6 +395,136 @@
        ========================================================================== */
     const ARCHIVE = [
       {
+        date: "2026-12-02",
+        round: 8,
+        quizDate: "2026-12-01",
+        quizRound: 7,
+        words: [
+          {
+            term: "price-to-book ratio (P/B)",
+            meaning: "주가순자산비율, 주가를 주당순자산으로 나눈 지표",
+            en: "Bank stocks are often valued using the price-to-book ratio.",
+            ko: "은행주는 흔히 주가순자산비율(P/B)을 기준으로 가치를 평가한다."
+          },
+          {
+            term: "exchange-traded fund (ETF)",
+            meaning: "상장지수펀드, 거래소에서 주식처럼 사고파는 펀드",
+            en: "Beginners often start investing with a broad market exchange-traded fund.",
+            ko: "초보 투자자들은 흔히 시장 전체를 추종하는 상장지수펀드(ETF)로 투자를 시작한다."
+          },
+          {
+            term: "quantitative tightening",
+            meaning: "양적 긴축, 중앙은행이 보유 자산을 줄여 유동성을 회수하는 정책",
+            en: "Quantitative tightening drained excess cash from the financial system.",
+            ko: "양적 긴축은 금융 시스템에서 과잉 현금을 회수했다."
+          },
+          {
+            term: "book value",
+            meaning: "장부가치, 회계장부상 자산에서 부채를 뺀 순자산 가치",
+            en: "The company's shares are trading below its book value per share.",
+            ko: "그 회사의 주가는 주당 장부가치보다 낮은 가격에 거래되고 있다."
+          },
+          {
+            term: "insider trading",
+            meaning: "내부자 거래, 미공개 중요 정보를 이용한 불법 주식 거래",
+            en: "Regulators charged the executive with illegal insider trading.",
+            ko: "당국은 그 임원을 불법 내부자 거래 혐의로 기소했다."
+          },
+          {
+            term: "asset allocation",
+            meaning: "자산 배분, 주식·채권·현금 등에 자산을 나누어 투자하는 전략",
+            en: "Smart asset allocation helps reduce portfolio swings during downturns.",
+            ko: "현명한 자산 배분은 하락장에서 포트폴리오의 흔들림을 줄여 준다."
+          },
+          {
+            term: "debt-to-equity ratio",
+            meaning: "부채비율, 자기자본 대비 총부채의 비율",
+            en: "Rising interest rates hurt companies with a high debt-to-equity ratio.",
+            ko: "금리 상승은 부채비율이 높은 기업에 타격을 준다."
+          },
+          {
+            term: "stock split",
+            meaning: "주식 분할, 한 주를 여러 주로 나누어 주당 가격을 낮추는 것",
+            en: "The tech giant announced a 10-for-1 stock split to attract retail buyers.",
+            ko: "그 거대 기술 기업은 개인 투자자 유입을 위해 10대 1 주식 분할을 발표했다."
+          },
+          {
+            term: "dividend payout ratio",
+            meaning: "배당성향, 순이익 중 주주에게 배당금으로 주는 비율",
+            en: "A sustainable dividend payout ratio leaves enough cash for future growth.",
+            ko: "지속 가능한 배당성향은 미래 성장을 위한 현금을 충분히 남겨 둔다."
+          },
+          {
+            term: "fiscal policy",
+            meaning: "재정 정책, 정부가 세금과 재정 지출로 경기를 조절하는 정책",
+            en: "Expansionary fiscal policy boosted infrastructure spending this year.",
+            ko: "확장적 재정 정책이 올해 인프라 지출을 끌어올렸다."
+          }
+        ],
+        quiz: [
+          {
+            parts: ["A ", " sent the heavily shorted stock up 40% in a ", "."],
+            answers: ["short squeeze", "single day"],
+            fullEn: "A short squeeze sent the heavily shorted stock up 40% in a single day.",
+            ko: "숏 스퀴즈로 공매도가 몰린 종목이 하루 만에 40% 급등했다."
+          },
+          {
+            parts: ["Value investors insist on a ", " before buying any ", "."],
+            answers: ["margin of safety", "stock"],
+            fullEn: "Value investors insist on a margin of safety before buying any stock.",
+            ko: "가치 투자자들은 어떤 주식이든 사기 전에 안전마진을 확보하라고 강조한다."
+          },
+          {
+            parts: ["Management raised its full-year ", " during the ", "."],
+            answers: ["outlook", "earnings call"],
+            fullEn: "Management raised its full-year outlook during the earnings call.",
+            ko: "경영진은 실적발표 컨퍼런스콜에서 연간 전망을 상향했다."
+          },
+          {
+            parts: ["Markets rallied on ", " of a ", " in December."],
+            answers: ["expectations", "rate cut"],
+            fullEn: "Markets rallied on expectations of a rate cut in December.",
+            ko: "12월 금리 인하 기대에 시장이 상승했다."
+          },
+          {
+            parts: ["The manufacturing ", " fell below 50, signaling ", "."],
+            answers: ["purchasing managers' index", "contraction"],
+            fullEn: "The manufacturing purchasing managers' index fell below 50, signaling contraction.",
+            ko: "제조업 구매관리자지수(PMI)가 50 아래로 떨어져 위축을 시사했다."
+          },
+          {
+            parts: ["The agency cut the company's ", " to ", "."],
+            answers: ["credit rating", "junk status"],
+            fullEn: "The agency cut the company's credit rating to junk status.",
+            ko: "그 신용평가사는 회사의 신용등급을 투자부적격(정크)으로 낮췄다."
+          },
+          {
+            parts: ["", " lets you buy more ", " when prices fall."],
+            answers: ["Dollar-cost averaging", "shares"],
+            fullEn: "Dollar-cost averaging lets you buy more shares when prices fall.",
+            ko: "분할 매수(DCA)를 하면 가격이 떨어질 때 더 많은 주식을 살 수 있다."
+          },
+          {
+            parts: ["The firm's ", " has stayed above 15% for five ", "."],
+            answers: ["return on equity", "years"],
+            fullEn: "The firm's return on equity has stayed above 15% for five years.",
+            ko: "그 회사의 자기자본이익률(ROE)은 5년째 15%를 웃돌고 있다."
+          },
+          {
+            parts: ["The chipmaker plans to increase ", " on new ", "."],
+            answers: ["capital expenditure", "plants"],
+            fullEn: "The chipmaker plans to increase capital expenditure on new plants.",
+            ko: "그 반도체 회사는 새 공장에 대한 설비투자(capex)를 늘릴 계획이다."
+          },
+          {
+            parts: ["The exchange halted trading for 20 minutes after the ", " was ", "."],
+            answers: ["circuit breaker", "triggered"],
+            fullEn: "The exchange halted trading for 20 minutes after the circuit breaker was triggered.",
+            ko: "서킷브레이커가 발동되자 거래소는 20분간 거래를 중단했다."
+          }
+        ]
+      },
+      {
         date: "2026-12-01",
         round: 7,
         words: [
