@@ -395,6 +395,136 @@
        ========================================================================== */
     const ARCHIVE = [
       {
+        date: "2026-12-15",
+        round: 21,
+        quizDate: "2026-12-14",
+        quizRound: 20,
+        words: [
+          {
+            term: "market order",
+            meaning: "시장가 주문, 현재 시장에서 체결 가능한 최선의 가격으로 즉시 사거나 파는 주문",
+            en: "If you want your trade executed immediately regardless of slight price fluctuations, place a market order.",
+            ko: "약간의 가격 변동과 무관하게 거래를 즉시 체결하고 싶다면 시장가 주문을 넣으세요."
+          },
+          {
+            term: "trailing stop",
+            meaning: "추적 손절매, 주가가 오르면 손절 기준가도 함께 따라 올라가도록 설정하는 주문",
+            en: "She set a 10% trailing stop to lock in her gains if the rally suddenly reverses.",
+            ko: "그녀는 상승세가 갑자기 꺾일 경우 수익을 지키기 위해 10% 추적 손절매를 설정했다."
+          },
+          {
+            term: "lock-up period",
+            meaning: "보호예수 기간, 상장(IPO) 직후 대주주나 임직원이 주식을 팔지 못하도록 묶어 두는 기간",
+            en: "Shares dipped as early investors sold their stakes right after the six-month lock-up period expired.",
+            ko: "6개월 보호예수 기간이 끝나자마자 초기 투자자들이 지분을 팔면서 주가가 하락했다."
+          },
+          {
+            term: "dilution",
+            meaning: "지분 희석, 유상증자·전환사채 등으로 주식 수가 늘어나 기존 주주의 지분 가치가 줄어드는 현상",
+            en: "Existing shareholders worried about dilution after the biotech firm announced a new share offering.",
+            ko: "그 바이오 기업이 신규 유상증자를 발표하자 기존 주주들은 지분 희석을 우려했다."
+          },
+          {
+            term: "rights offering",
+            meaning: "유상증자(주주배정 증자), 기존 주주에게 일정 비율로 신주를 살 권리를 부여해 자금을 조달하는 방식",
+            en: "The airline launched a rights offering to raise fresh capital and pay down high-interest debt.",
+            ko: "그 항공사는 신규 자본을 조달하고 고금리 부채를 갚기 위해 주주배정 유상증자를 단행했다."
+          },
+          {
+            term: "contango",
+            meaning: "콘탱고, 선물 가격이 현물 가격보다 높게 형성되는 정상 시장 상태",
+            en: "When the oil market is in contango, storing crude for future delivery becomes more profitable.",
+            ko: "원유 시장이 콘탱고 상태일 때는 미래 인도를 위해 원유를 비축해 두는 편이 더 유리해진다."
+          },
+          {
+            term: "backwardation",
+            meaning: "백워데이션, 현물 가격이 선물 가격보다 높게 형성되는 현물 부족·단기 강세 상태",
+            en: "Tight near-term copper supplies pushed the futures curve into steep backwardation.",
+            ko: "단기 구리 공급이 빠듯해지면서 선물 곡선이 가파른 백워데이션 상태로 접어들었다."
+          },
+          {
+            term: "implied volatility",
+            meaning: "내재변동성, 옵션 가격에 반영되어 있는 향후 기초자산의 예상 변동성",
+            en: "Implied volatility usually spikes ahead of a company's quarterly earnings announcement.",
+            ko: "내재변동성은 보통 기업의 분기 실적 발표를 앞두고 급등한다."
+          },
+          {
+            term: "put-call ratio",
+            meaning: "풋-콜 비율, 콜옵션 거래량 대비 풋옵션 거래량 비율로 시장 심리를 가늠하는 지표",
+            en: "A rising put-call ratio signals that traders are buying more downside protection.",
+            ko: "풋-콜 비율 상승은 트레이더들이 하락 방어용 포지션을 더 많이 사고 있음을 시사한다."
+          },
+          {
+            term: "mean reversion",
+            meaning: "평균 회귀, 자산 가격이나 수익률이 결국 장기 평균 수준으로 되돌아가려는 경향",
+            en: "Contrarian traders often bet on mean reversion after a sector experiences an extreme sell-off.",
+            ko: "역발상 투자자들은 특정 업종이 극단적인 매도세를 겪은 뒤 평균 회귀에 베팅하곤 한다."
+          }
+        ],
+        quiz: [
+          {
+            parts: ["Rising ", " levels have renewed concerns over fiscal sustainability in several European nations."],
+            answers: ["sovereign debt"],
+            fullEn: "Rising sovereign debt levels have renewed concerns over fiscal sustainability in several European nations.",
+            ko: "불어나는 국가 부채 수준으로 인해 몇몇 유럽 국가의 재정 건전성에 대한 우려가 다시 커졌다."
+          },
+          {
+            parts: ["A country's ", " is a key metric for evaluating its long-term financial stability."],
+            answers: ["debt-to-GDP ratio"],
+            fullEn: "A country's debt-to-GDP ratio is a key metric for evaluating its long-term financial stability.",
+            ko: "한 국가의 GDP 대비 부채비율은 장기적인 재정 안정성을 평가하는 핵심 지표다."
+          },
+          {
+            parts: ["Higher interest rates have significantly increased the government's annual ", " costs."],
+            answers: ["debt service"],
+            fullEn: "Higher interest rates have significantly increased the government's annual debt service costs.",
+            ko: "높아진 금리로 인해 정부의 연간 부채 상환 비용이 크게 증가했다."
+          },
+          {
+            parts: ["When interest rates hit rock bottom, the economy risked falling into a ", " where cash hoarding persists."],
+            answers: ["liquidity trap"],
+            fullEn: "When interest rates hit rock bottom, the economy risked falling into a liquidity trap where cash hoarding persists.",
+            ko: "금리가 바닥에 도달하자 현금 보유 성향만 이어지며 경제가 유동성 함정에 빠질 위험에 처했다."
+          },
+          {
+            parts: ["Lawmakers introduced a massive ", " package to support businesses during the slowdown."],
+            answers: ["fiscal stimulus"],
+            fullEn: "Lawmakers introduced a massive fiscal stimulus package to support businesses during the slowdown.",
+            ko: "의원들은 경기 둔화 속에서 기업을 지원하기 위해 대규모 재정 부양책을 발의했다."
+          },
+          {
+            parts: ["The administration adopted fiscal ", " measures to bring public debt back under control."],
+            answers: ["austerity"],
+            fullEn: "The administration adopted fiscal austerity measures to bring public debt back under control.",
+            ko: "행정부는 국가 부채를 다시 통제 가능한 수준으로 되돌리기 위해 긴축 재정 조치를 채택했다."
+          },
+          {
+            parts: ["Heavy ", " prevented the manufacturing firm from investing in new production lines."],
+            answers: ["debt overhang"],
+            fullEn: "Heavy debt overhang prevented the manufacturing firm from investing in new production lines.",
+            ko: "과도한 부채 부담으로 인해 그 제조업체는 신규 생산 라인에 투자하지 못했다."
+          },
+          {
+            parts: ["Cheap credit for over a decade allowed a ", " to survive without generating real profits."],
+            answers: ["zombie company"],
+            fullEn: "Cheap credit for over a decade allowed a zombie company to survive without generating real profits.",
+            ko: "10년 넘게 이어진 저금리 대출은 좀비 기업이 실질적인 이익을 내지 못하면서도 연명하게 만들었다."
+          },
+          {
+            parts: ["Regulators are closely monitoring risks within ", " that could threaten broader financial stability."],
+            answers: ["shadow banking"],
+            fullEn: "Regulators are closely monitoring risks within shadow banking that could threaten broader financial stability.",
+            ko: "규제 당국은 금융 안정성을 위협할 수 있는 그림자 금융 내 위험 요소를 면밀히 감시하고 있다."
+          },
+          {
+            parts: ["The failure of a major investment bank raised fears of ", " across global markets."],
+            answers: ["systemic risk"],
+            fullEn: "The failure of a major investment bank raised fears of systemic risk across global markets.",
+            ko: "대형 투자은행의 파산은 글로벌 시장 전반에 걸친 시스템적 위험에 대한 공포를 불러일으켰다."
+          }
+        ]
+      },
+      {
         date: "2026-12-14",
         round: 20,
         quizDate: "2026-12-13",
