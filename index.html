@@ -395,6 +395,136 @@
        ========================================================================== */
     const ARCHIVE = [
       {
+        date: "2026-12-19",
+        round: 25,
+        quizDate: "2026-12-18",
+        quizRound: 24,
+        words: [
+          {
+            term: "moving average",
+            meaning: "이동평균선, 일정 기간의 주가를 평균으로 이어 만든 추세선",
+            en: "The stock has stayed above its 200-day moving average for three straight months.",
+            ko: "이 주식은 석 달 연속 200일 이동평균선 위에 머물고 있다."
+          },
+          {
+            term: "death cross",
+            meaning: "데드크로스, 단기 이동평균선이 장기 이동평균선을 아래로 뚫는 하락 전환 신호",
+            en: "A death cross formed on the chart, prompting some traders to cut their positions.",
+            ko: "차트에 데드크로스가 나타나자 일부 트레이더는 보유 포지션을 줄였다."
+          },
+          {
+            term: "FOMO",
+            meaning: "포모, 소외될까 봐 뒤늦게라도 사려는 조급한 투자 심리",
+            en: "FOMO drove many retail investors to chase the stock near its peak.",
+            ko: "포모 심리 때문에 많은 개인 투자자가 고점 부근에서도 그 주식을 쫓아갔다."
+          },
+          {
+            term: "PEG ratio",
+            meaning: "주가수익성장비율, PER을 이익 성장률로 나눈 밸류에이션 지표",
+            en: "The stock looks expensive on P/E alone, but its PEG ratio of 1.2 seems reasonable.",
+            ko: "PER만 보면 비싸 보이지만 PEG 비율이 1.2라면 합리적인 수준으로 볼 수 있다."
+          },
+          {
+            term: "enterprise value (EV)",
+            meaning: "기업가치, 시가총액에 순부채를 더해 인수 관점에서 본 기업 전체의 가치",
+            en: "The acquirer paid an enterprise value of ten times EBITDA for the company.",
+            ko: "인수자는 그 회사에 EBITDA의 10배에 해당하는 기업가치를 지불했다."
+          },
+          {
+            term: "leveraged buyout (LBO)",
+            meaning: "차입매수, 대부분 빌린 돈으로 기업을 인수하는 방식",
+            en: "The private equity firm financed a leveraged buyout of the retailer using mostly debt.",
+            ko: "그 사모펀드는 대부분 차입금으로 유통업체를 차입매수했다."
+          },
+          {
+            term: "flash crash",
+            meaning: "플래시 크래시, 순식간에 주가가 급락했다가 빠르게 회복하는 현상",
+            en: "A flash crash wiped billions off the market's value within minutes before prices recovered.",
+            ko: "플래시 크래시로 몇 분 만에 시장에서 수십억 달러의 가치가 사라졌다가 가격이 회복됐다."
+          },
+          {
+            term: "after-hours trading",
+            meaning: "시간외 거래, 정규장 마감 후나 개장 전에 이루어지는 거래",
+            en: "The stock jumped in after-hours trading when the company released strong earnings.",
+            ko: "회사가 호실적을 발표하자 그 주식은 시간외 거래에서 급등했다."
+          },
+          {
+            term: "hyperinflation",
+            meaning: "초인플레이션, 물가가 통제 불능 수준으로 급격히 치솟는 현상",
+            en: "Hyperinflation eroded the value of the currency so fast that workers spent their wages the same day.",
+            ko: "초인플레이션이 통화 가치를 너무 빠르게 떨어뜨려 근로자들은 월급을 받은 날 바로 써 버렸다."
+          },
+          {
+            term: "open market operations",
+            meaning: "공개시장조작, 중앙은행이 국채 등을 사고팔아 시중 유동성을 조절하는 정책 수단",
+            en: "The central bank uses open market operations to adjust liquidity in the banking system.",
+            ko: "중앙은행은 공개시장조작으로 은행 시스템의 유동성을 조절한다."
+          }
+        ],
+        quiz: [
+          {
+            parts: ["The report showed ", " is taking hold, with price growth slowing for a fourth straight month."],
+            answers: ["disinflation"],
+            fullEn: "The report showed disinflation is taking hold, with price growth slowing for a fourth straight month.",
+            ko: "그 보고서는 물가 상승세가 넉 달 연속 둔화되며 디스인플레이션이 자리를 잡고 있음을 보여 주었다."
+          },
+          {
+            parts: ["In November, ", " rose 3.8%, though core prices cooled slightly."],
+            answers: ["headline inflation"],
+            fullEn: "In November, headline inflation rose 3.8%, though core prices cooled slightly.",
+            ko: "11월 헤드라인 물가상승률은 3.8% 올랐지만 근원 물가는 소폭 진정됐다."
+          },
+          {
+            parts: ["The index broke above its recent high but quickly reversed, trapping buyers in a classic ", "."],
+            answers: ["bull trap"],
+            fullEn: "The index broke above its recent high but quickly reversed, trapping buyers in a classic bull trap.",
+            ko: "지수가 최근 고점을 넘어섰지만 곧 되돌려지며 매수자들을 전형적인 불 트랩에 가두었다."
+          },
+          {
+            parts: ["Traders turned more bullish after the stock formed a ", " on the daily chart."],
+            answers: ["golden cross"],
+            fullEn: "Traders turned more bullish after the stock formed a golden cross on the daily chart.",
+            ko: "그 주식이 일봉 차트에서 골든크로스를 만들자 트레이더들은 더 강세 쪽으로 돌아섰다."
+          },
+          {
+            parts: ["A ", " fund acquired the logistics company and took it off the stock exchange."],
+            answers: ["private equity"],
+            fullEn: "A private equity fund acquired the logistics company and took it off the stock exchange.",
+            ko: "한 사모펀드가 그 물류 회사를 인수해 증시에서 상장 폐지했다."
+          },
+          {
+            parts: ["AI startups raised record amounts of ", " this year."],
+            answers: ["venture capital"],
+            fullEn: "AI startups raised record amounts of venture capital this year.",
+            ko: "올해 AI 스타트업들은 기록적인 벤처캐피털 자금을 조달했다."
+          },
+          {
+            parts: ["Norway's ", " is one of the largest investors in global equities."],
+            answers: ["sovereign wealth fund"],
+            fullEn: "Norway's sovereign wealth fund is one of the largest investors in global equities.",
+            ko: "노르웨이 국부펀드는 글로벌 주식시장의 최대 투자자 중 하나다."
+          },
+          {
+            parts: ["A stronger dollar usually pulls capital out of ", "."],
+            answers: ["emerging markets"],
+            fullEn: "A stronger dollar usually pulls capital out of emerging markets.",
+            ko: "달러가 강해지면 대개 신흥국에서 자금이 빠져나간다."
+          },
+          {
+            parts: ["On a ", " basis, Korea's per-capita income is higher than its nominal figure suggests."],
+            answers: ["purchasing power parity"],
+            fullEn: "On a purchasing power parity basis, Korea's per-capita income is higher than its nominal figure suggests.",
+            ko: "구매력평가(PPP) 기준으로 보면 한국의 1인당 소득은 명목 수치가 보여 주는 것보다 높다."
+          },
+          {
+            parts: ["Economists warned that the rally in unprofitable tech stocks was turning into a ", "."],
+            answers: ["speculative bubble"],
+            fullEn: "Economists warned that the rally in unprofitable tech stocks was turning into a speculative bubble.",
+            ko: "경제학자들은 적자 기술주의 상승세가 투기적 거품으로 변하고 있다고 경고했다."
+          }
+        ]
+      },
+      {
         date: "2026-12-18",
         round: 24,
         quizDate: "2026-12-17",
